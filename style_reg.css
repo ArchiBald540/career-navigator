@@ -1,0 +1,83 @@
+html {
+    zoom: 0.67;
+}
+
+.reg_title {
+    font-family: 'Jura', sans-serif;
+    position: absolute;
+    top: 138px;
+    right: 311.5px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.body_reg {
+    font-family: 'Jura', sans-serif;
+}
+
+.reg_form_list {
+    position: absolute;
+    top: 245px;
+    right: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.reg_item {
+    display: grid;
+    grid-template-columns: 177px 465px;
+    align-items: center;
+    column-gap: 0;
+}
+
+.reg_item label{
+    font-size: 24px;
+}
+
+.reg_item input {
+    width: 465px;
+    height: 60px;
+    box-sizing: border-box;
+    font-family: 'Jura', sans-serif;
+    font-size: 20px;
+    padding: 18px 294px 18px 10px;
+}
+
+.reg_item_type {
+    display: flex;
+    gap: 50px;
+    padding-left: 64.5px;
+    padding-right: 64.5px;
+    margin: 0 auto;
+}
+
+.reg_type span {
+    font-size: 28px;
+    transform: translateY(-16px);
+    display: inline-block;
+
+}
+
+.reg_type img {
+    margin-left: 25px;
+}
+
+.reg_buttom {
+    font-weight: 700;
+    font-size: 28px;
+    padding: 15px 30px;
+    background-color: #CFB3E9;
+    border-radius: 20px;
+    width: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.reg_log {
+    font-size: 20;
+    margin: 0 auto;
+}

@@ -1,0 +1,70 @@
+html {
+    zoom: 0.67;
+}
+
+* { 
+    margin: 0; 
+    padding: 0;
+}
+
+.navigator {
+    padding-top: 50px;
+    margin-inline: auto;
+}
+
+.navigator__list {
+    display: flex;
+    gap: 50px;
+    white-space: nowrap;
+    justify-content: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.body_index {
+    font-family: 'Jura', sans-serif;
+    background-image: url("images/backgraund.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-color: #ffffff;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.navigator__list-link {
+    color: #000000;
+    font-weight: 400;
+    font-size: 40px;
+}
+
+.hero__title {
+    position: absolute;
+    top: 473px;
+    left: 100px;
+    font-weight: 700;
+    font-size: 80px;
+}
+
+.desc {
+    position: absolute;
+    top: 763px;
+    left: 100px;
+    bottom: 136px;
+    font-size: 36px;
+}
+
+.second_desc {
+    position:absolute;
+    top: 763px;
+    left: 1001px;
+    right: 196px;
+    bottom: 222px;
+    font-size: 36px}

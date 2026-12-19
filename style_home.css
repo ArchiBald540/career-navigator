@@ -1,0 +1,204 @@
+html {
+    zoom: 0.67;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body_home {
+    font-family: 'Jura', sans-serif;
+    background-color: #ffffff;
+}
+
+.menu {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #cccccc;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.partners_logo {
+    width: 130px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #cccccc;
+}
+
+.partners_logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav_menu {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.menu_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    list-style: none;
+}
+
+.menu_list_item a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.menu_list_item .active {
+    border-bottom: 2px solid #8e75a8;
+    padding-bottom: 10px;
+}
+
+.partners_search {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_search input {
+    width: 90px;
+    border: none;
+    outline: none;
+    font-family: 'Jura', sans-serif;
+    font-size: 18px;
+    text-align: right;
+}
+
+.search_icon {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #888888;
+    border-radius: 50%;
+    margin-left: 10px;
+    position: relative;
+}
+
+.search_icon::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 1px;
+    background-color: #888888;
+    right: -5px;
+    bottom: -3px;
+    transform: rotate(45deg);
+}
+
+.partners_user {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_user img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.partners_user span {
+    font-size: 18px;
+}
+
+.home_main {
+    width: 1460px;
+    margin: 0 auto;
+    padding-top: 85px;
+}
+
+.home_filters {
+    display: flex;
+    gap: 45px;
+    margin-bottom: 60px;
+}
+
+.home_filter {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.home_filter label {
+    font-size: 20px;
+}
+
+.home_filter select {
+    width: 200px;
+    height: 40px;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    background-color: white;
+    font-family: 'Jura', sans-serif;
+    font-size: 17px;
+    padding: 0 10px;
+}
+
+.tasks_list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 100px;
+    row-gap: 50px;
+}
+
+.task_card {
+    height: 420px;
+    box-sizing: border-box;
+    padding: 45px 40px;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+
+    border: 2px solid #222222;
+    border-radius: 20px;
+    background-color: white;
+
+    text-decoration: none;
+    color: black;
+}
+
+.task_card h2 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+.task_card p {
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.task_card span {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.task_card .task_arrow {
+    position: absolute;
+    right: 40px;
+    bottom: 45px;
+    font-size: 35px;
+    font-weight: 400;
+}

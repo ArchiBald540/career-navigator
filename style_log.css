@@ -1,0 +1,64 @@
+html {
+    zoom: 0.67;
+}
+
+.log_buttom {
+    font-weight: 700;
+    font-size: 28px;
+    padding: 15px 30px;
+    background-color: #CFB3E9;
+    border-radius: 20px;
+    width: 135px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    text-decoration: none;
+}
+
+.log_title {
+    font-family: 'Jura', sans-serif;
+    position: absolute;
+    top: 400.5px;
+    right: 307.5px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+
+.log_item input {
+    width: 465px;
+    height: 60px;
+    box-sizing: border-box;
+    font-family: 'Jura', sans-serif;
+    font-size: 20px;
+    padding: 18px 294px 18px 10px;
+}
+
+.log_item {
+    font-family: 'Jura', sans-serif;
+    display: grid;
+    grid-template-columns: 177px 465px;
+    align-items: center;
+    column-gap: 0;
+}
+
+.log_form_list {
+    position: absolute;
+    top: 507.5px;
+    right: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.log_type {
+    font-size: 20;
+    font-family: 'Jura', sans-serif;
+    margin: 0 auto;
+}
+
+.log_item label{
+    font-size: 24px;
+}

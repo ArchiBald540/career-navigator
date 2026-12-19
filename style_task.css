@@ -1,0 +1,261 @@
+html {
+    zoom: 0.67;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body_task {
+    font-family: 'Jura', sans-serif;
+    background-color: #ffffff;
+}
+
+/* Верхнее меню */
+
+.menu {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #cccccc;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.partners_logo {
+    width: 160px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #cccccc;
+}
+
+.partners_logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav_menu {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.menu_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    list-style: none;
+}
+
+.menu_list_item a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+/* Поиск */
+
+.partners_search {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_search input {
+    width: 90px;
+    border: none;
+    outline: none;
+    font-family: 'Jura', sans-serif;
+    font-size: 18px;
+    text-align: right;
+}
+
+.search_icon {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #888888;
+    border-radius: 50%;
+    margin-left: 10px;
+    position: relative;
+}
+
+.search_icon::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 1px;
+    background-color: #888888;
+    right: -5px;
+    bottom: -3px;
+    transform: rotate(45deg);
+}
+
+/* Профиль */
+
+.partners_user {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_user img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.partners_user span {
+    font-size: 18px;
+}
+
+/* Кнопка назад */
+
+.task_back {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #cccccc;
+}
+
+.task_back a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.task_back span {
+    font-size: 35px;
+    margin-right: 15px;
+}
+
+/* Основная часть */
+
+.task_main {
+    width: 1496px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 48px 200px;
+}
+
+/* Заголовок */
+
+.task_title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+/* Описание задания */
+
+.task_text {
+    font-size: 24px;
+    line-height: 1.25;
+}
+
+.task_text p {
+    margin-bottom: 35px;
+}
+
+.task_text h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.task_text ul {
+    padding-left: 35px;
+    margin-bottom: 30px;
+}
+
+/* Поле для ответа */
+
+.task_answer {
+    width: 100%;
+    height: 345px;
+    box-sizing: border-box;
+
+    border: 2px solid #777777;
+    border-radius: 10px;
+
+    padding: 30px 36px;
+
+    font-family: 'Jura', sans-serif;
+    font-size: 20px;
+
+    resize: none;
+    outline: none;
+}
+
+.task_answer::placeholder {
+    color: #cccccc;
+}
+
+/* Загрузка файла */
+
+.task_upload_text {
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.task_buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Кнопка загрузки */
+
+.task_upload {
+    width: 191px;
+    height: 58px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #222222;
+    border-radius: 10px;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.task_upload input {
+    display: none;
+}
+
+/* Кнопка отправки */
+
+.task_send {
+    width: 200px;
+    height: 58px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: #CFB3E9;
+
+    font-family: 'Jura', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+}

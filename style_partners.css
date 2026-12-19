@@ -1,0 +1,151 @@
+html {
+    zoom: 0.67;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body_partners {
+    font-family: 'Jura', sans-serif;
+    background-color: #ffffff;
+}
+
+.menu {
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+
+.partners_logo {
+    width: 130px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #cccccc;
+}
+
+.partners_logo img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.nav_menu {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.menu_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    width: 100%;
+    list-style: none;
+}
+
+.menu_list_item a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+.menu_list_item .active {
+    border-bottom: 2px solid #8e75a8;
+    padding-bottom: 10px;
+}
+
+.partners_search {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_search input {
+    width: 90px;
+    border: none;
+    outline: none;
+    font-family: 'Jura', sans-serif;
+    font-size: 18px;
+    text-align: right;
+}
+
+.search_icon {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #888888;
+    border-radius: 50%;
+    margin-left: 10px;
+    position: relative;
+}
+
+.search_icon::after {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 1px;
+    background-color: #888888;
+    right: -5px;
+    bottom: -3px;
+    transform: rotate(45deg);
+}
+
+.partners_user {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 25px;
+    border-left: 1px solid #cccccc;
+}
+
+.partners_user img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.partners_user span {
+    font-size: 18px;
+}
+
+.partners_main {
+    width: 1270px;
+    margin: 0 auto;
+    padding-top: 85px;
+}
+
+.partners_list {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    column-gap: 90px;
+    row-gap: 90px;
+}
+
+.partner {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.partner p {
+    color: #111111;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.partner span {
+    color: #e9a15f;
+    font-size: 28px;
+}
